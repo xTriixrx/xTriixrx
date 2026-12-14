@@ -65,21 +65,21 @@
 
 | Type | Rapid ⏲️ | Blitz ⚡ | Bullet 🔫 |
 |:---:|:---:|:---:|:---:|
-| Current | 1035 | 570 | 187 |
+| Current | 1051 | 570 | 187 |
 | Best | 1227 | 748 | 370 |
 
 | White ⚪ | Black ⚫ | Result 🏆 | Date 📅 | Position 🗺️ | Type 🕕 |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| maharjankishor | **xTriixrx** | resigned ❌ | 6/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=2R1r1k1/5ppp/1p6/3p4/3P4/B3Pb2/3K1P2/2R5 b - - 1 34">Link</a> | Rapid |
-| **xTriixrx** | Ramiverda | win 🥇 | 6/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=5r1k/1p1b2pp/1Q3p2/5N2/p7/1B1P4/PPP3PP/5R1K b - - 0 26">Link</a> | Rapid |
-| **xTriixrx** | jboots61 | resigned ❌ | 2/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=r2q1r1k/7n/p3Bb2/1p3pB1/4p3/P1Q3R1/1PP1nPPP/3R2K1 w - - 1 24">Link</a> | Rapid |
-| Rk299290 | **xTriixrx** | resigned ❌ | 30/11/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=2r1r1k1/2p5/p2p1p1p/1p1P2pq/1P1NP1n1/P1P3B1/4Q1PP/R3R1K1 b - - 1 25">Link</a> | Rapid |
-| Aaradhy_1013 | **xTriixrx** | resigned ❌ | 28/11/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=r4rk1/ppp2pp1/5q1p/2b2N2/4B3/2P5/PP3PPP/R2QR1K1 b - - 0 16">Link</a> | Rapid |
-| mania826 | **xTriixrx** | resigned ❌ | 28/11/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=2kr4/ppp2pbp/2np1n2/3Np1Bb/2B1P2N/3P4/PPP2PPP/R4RK1 b - - 4 13">Link</a> | Rapid |
-| **xTriixrx** | TheWolfmanCometh | repetition ⏸️ | 28/11/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=6k1/5pp1/1Q5p/2p1q3/P7/7P/1P4PK/8 w - - 10 38">Link</a> | Rapid |
-| brunoghezzi | **xTriixrx** | resigned ❌ | 27/11/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=7k/1p1q1prp/2p2p1b/p2p1p1Q/3PrP1N/1PP1P1PP/P4K2/R5R1 b - - 2 22">Link</a> | Rapid |
-| **xTriixrx** | Paljuka | win 🥇 | 27/11/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/8/8/8/8/3K4/2Q5/2k5 b - - 8 82">Link</a> | Rapid |
-| Zorro-Gamer | **xTriixrx** | win 🥇 | 27/11/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/6pk/2N1p2p/3pBp2/3P1P2/2b1K1P1/3q3P/5r2 w - - 6 49">Link</a> | Rapid |
+| **xTriixrx** | ozanakaozinaki | win 🥇 | 13/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/pp6/4r3/4Pk2/4Q3/2P1KN2/PP6/8 b - - 2 42">Link</a> | Rapid |
+| Shubhamtyler | **xTriixrx** | win 🥇 | 13/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=3r1rk1/ppp3p1/4nn1p/4p3/8/2N1P2P/PP4P1/R4RK1 w - - 1 19">Link</a> | Rapid |
+| arrows1 | **xTriixrx** | win 🥇 | 13/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/8/8/3K4/8/2k5/8/qq6 w - - 0 79">Link</a> | Rapid |
+| **xTriixrx** | Falkoni2019 | repetition ⏸️ | 13/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/8/p3nP2/1p2P1kp/1P1B4/2P3K1/8/8 w - - 19 54">Link</a> | Rapid |
+| **xTriixrx** | binyaminkos | win 🥇 | 12/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=r2q4/5p1k/2n1rnpQ/1p2pN1b/p1p1P3/2PP1PBP/1PB3P1/R2R2K1 b - - 0 23">Link</a> | Rapid |
+| ke1088 | **xTriixrx** | resigned ❌ | 12/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=1k1rr3/pp3p2/6pp/2p5/2NpPP2/1P1P4/P1P4P/R3R1K1 b - - 0 26">Link</a> | Rapid |
+| **xTriixrx** | Fishary | resigned ❌ | 12/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=r1bqk2r/1ppp1ppp/p1n5/2n1p3/B7/P1PQ1N2/1PP2PPP/R1B1K2R w KQkq - 2 9">Link</a> | Rapid |
+| LowkeyWest | **xTriixrx** | win 🥇 | 12/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=r4rk1/p4ppp/3pp3/3p4/n2q4/3PRQ2/5PPP/5RK1 w - - 0 21">Link</a> | Rapid |
+| Mr_Fister0 | **xTriixrx** | win 🥇 | 12/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/6pk/7p/p7/8/7P/r7/1q5K w - - 7 48">Link</a> | Rapid |
+| **xTriixrx** | happymanithiya1 | resigned ❌ | 12/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=r2qk2r/1b3ppp/2pbp3/8/2pPn3/2P1B3/4NPPP/R2Q1RK1 w kq - 0 21">Link</a> | Rapid |
 
 <!--END_SECTION:chessStats-->
 </div>
